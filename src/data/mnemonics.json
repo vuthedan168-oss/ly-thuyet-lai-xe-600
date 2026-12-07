@@ -1,0 +1,236 @@
+[
+  {
+    "chapter": 1,
+    "chapterTitle": "Quy định chung & quy tắc giao thông",
+    "rangeLabel": "Câu 1 – 180 (gồm 47 câu điểm liệt)",
+    "coreIdea": "Nắm định nghĩa gốc, thứ bậc hiệu lệnh, bảng tốc độ 4 nhóm xe ngoài đô thị và nhóm hành vi bị nghiêm cấm tuyệt đối.",
+    "antiTrapNote": "Không dùng mẹo chọn đáp án dài nhất hay hễ thấy 'Cả hai/ba ý trên' là chọn. Câu 5, 6, 19, 26, 170 đều có lựa chọn 'Cả...' nhưng là bẫy sai.",
+    "tips": [
+      {
+        "id": "c1-hierarchy",
+        "title": "Thứ bậc hiệu lệnh: CSGT > Đèn > Biển > Vạch",
+        "summary": "Khi báo hiệu tại một nút giao mâu thuẫn nhau, hiệu lệnh người điều khiển đứng cao nhất.",
+        "rule": "Thứ tự hiệu lệnh là người điều khiển giao thông > đèn tín hiệu > biển báo > vạch kẻ/dấu hiệu mặt đường. Trong nhóm biển báo, biển tạm thời dùng khi thi công được ưu tiên hơn biển cố định. Tay CSGT giơ thẳng đứng = các hướng dừng trừ xe đã vào giao lộ; hai tay dang ngang = phía trước/sau dừng, hai bên được đi theo quy định.",
+        "scope": "Áp dụng cho nhóm câu hiệu lệnh điều tiết và thứ tự ưu tiên báo hiệu (Câu 36–40).",
+        "exceptions": "Đèn vàng nhấp nháy được đi nhưng phải giảm tốc, quan sát nhường người đi bộ/xe lăn — khác với đèn vàng sáng đứng yên phải dừng trước vạch (trừ khi đã lỡ qua vạch dừng).",
+        "exampleIds": [36, 37, 38, 39, 40]
+      },
+      {
+        "id": "c1-prohibitions",
+        "title": "Bẫy 'Cả hai ý trên' trong nhóm hành vi bị nghiêm cấm",
+        "summary": "Đọc từng vế để loại đối tượng không bị cấm thay vì gom hết.",
+        "rule": "Chỉ hành vi gây nguy hiểm trực tiếp hoặc trái pháp luật mới bị nghiêm cấm (nồng độ cồn/ma túy khi lái xe, giao xe cho người không đủ điều kiện/hết điểm GPLX, lạng lách, sử dụng điện thoại cầm tay, rải vật sắc nhọn).",
+        "scope": "Nhóm câu khái niệm, hành vi bị cấm & điểm liệt đầu chương (Câu 5, 6, 19, 24–32, 170).",
+        "exceptions": "Câu 19: xe đạp đi trên quốc lộ KHÔNG bị cấm. Câu 26: người được chở trên xe cơ giới KHÔNG thuộc đối tượng bị cấm uống rượu bia (chỉ người lái). Câu 170: cạnh tranh lành mạnh/giảm giá hút khách KHÔNG bị cấm.",
+        "exampleIds": [5, 6, 19, 26, 170]
+      },
+      {
+        "id": "c1-licenses-age",
+        "title": "Thang tuổi & phân hạng GPLX mới theo Luật 36/2024",
+        "summary": "Gắn mốc tuổi vào đúng nhóm chỗ ngồi: 16 (gắn máy) → 18 (A1/A/B/C1) → 21 (C) → 24 (D1/D2) → 27 (D).",
+        "rule": "Hạng B: ô tô chở người đến 8 chỗ (không kể lái xe) và tải <= 3.500 kg. C1: tải > 3.500 đến 7.500 kg. C: tải > 7.500 kg. D1: >8 đến 16 chỗ. D2: >16 đến 29 chỗ. D: >29 chỗ và xe giường nằm. Đuôi E: kéo rơ moóc >750 kg / sơ mi rơ moóc / nối toa.",
+        "scope": "Áp dụng cho toàn bộ nhóm tuổi và phân hạng GPLX mới từ 01/01/2025 (Câu 118–135).",
+        "exceptions": "Câu 121: tuổi tối đa lái xe trên 29 chỗ / giường nằm là 57 (nam) và 55 (nữ) — không phải 55/50 như quy định cũ. Câu 125: hạng A1 mới sau 01/01/2025 lái mô tô đến 125 cm3 hoặc <= 11 kW (không lái mô tô ba bánh).",
+        "exampleIds": [120, 121, 125, 128, 132]
+      },
+      {
+        "id": "c1-speed-distance",
+        "title": "Bảng tốc độ 90–80–70–60 (đường đôi) và giảm 10 km/h (2 chiều)",
+        "summary": "Nhớ trục 4 bậc ngoài khu dân cư thay vì học vẹt từng câu rời rạc.",
+        "rule": "Trong khu dân cư: 60 km/h (đường đôi/1 chiều >=2 làn) và 50 km/h (2 chiều/1 làn). Ngoài khu dân cư đường đôi: 90 (con <=28 chỗ, tải <=3,5t) → 80 (>28 chỗ, tải >3,5t) → 70 (buýt, đầu kéo sơ-mi, mô tô, chuyên dùng) → 60 (kéo rơ moóc, xi-téc, trộn bê tông). Đường 2 chiều giảm mỗi mức 10 km/h. Khoảng cách an toàn: 60→35m, 80→55m, 100→70m, 120→100m.",
+        "scope": "Áp dụng cho nhóm tốc độ và khoảng cách tối thiểu (Câu 144–161).",
+        "exceptions": "Câu 144: xe máy chuyên dùng, xe gắn máy tối đa 40 km/h (không phụ thuộc trong/ngoài đô thị). Câu 157: xe chở hàng 4 bánh có gắn động cơ là 50 km/h (khác xe chở người 4 bánh).",
+        "exampleIds": [144, 149, 151, 157, 159]
+      },
+      {
+        "id": "c1-highway-stop",
+        "title": "Cao tốc, đường ngang & khoảng cách dừng đỗ chuẩn",
+        "summary": "Tách rõ các con số cố định: 0,25 m sát lề · 20 m xe ngược chiều · 150 m cảnh báo trên cao tốc · 4 giờ liên tục / 10 giờ/ngày.",
+        "rule": "Lỡ lối ra cao tốc phải đi tiếp tới lối ra sau; làn khẩn cấp chỉ dành cho xe gặp sự cố (khi dừng phải đặt cảnh báo sau xe >=150 m) và xe ưu tiên làm nhiệm vụ khẩn cấp (được đi ngược chiều trên làn khẩn cấp). Chuyển làn phải bật xi-nhan trước khi đổi làn.",
+        "scope": "Áp dụng cho nhóm dừng/đỗ, chuyển hướng, đường sắt, hầm bộ và cao tốc (Câu 54–62, 101–117, 171–172).",
+        "exceptions": "Không phải lúc nào trong hầm cũng chỉ chạy 1 làn — chỉ chuyển làn ở nơi được phép, tuyệt đối không dừng đỗ tự do, không quay đầu/lùi và luôn bật đèn cốt.",
+        "exampleIds": [60, 61, 114, 115, 171]
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "chapterTitle": "Văn hóa & đạo đức giao thông",
+    "rangeLabel": "Câu 181 – 205 (gồm 2 câu điểm liệt)",
+    "coreIdea": "Ưu tiên cứu người/khống chế nguồn cháy trước, bảo toàn hiện trường và tuân thủ đạo đức nghề nghiệp vận tải.",
+    "antiTrapNote": "Đừng đánh đồng mọi phương án nghe nhân văn đều đúng: Câu 204 hỏi hành động TRƯỚC TIÊN khi xe cháy (phải tấp lề, tránh đám đông/chất cháy và tắt khóa điện trước khi chữa cháy hoặc gọi hỗ trợ).",
+    "tips": [
+      {
+        "id": "c2-accident-priority",
+        "title": "Trình tự xử lý tai nạn: An toàn hiện trường → Cấp cứu 115 → Không trốn tránh",
+        "summary": "Gặp tai nạn hoặc va chạm, giữ nguyên hiện trường khi có nạn nhân nặng và báo cơ quan chức năng.",
+        "rule": "Phải dừng lại bảo vệ hiện trường, cấp cứu người bị nạn, gọi cấp cứu 115 / công an và ở lại hiện trường phối hợp giải quyết; tuyệt đối không bỏ mặc nạn nhân hoặc lấy lý do đường vắng để bỏ đi.",
+        "scope": "Áp dụng cho nhóm ứng xử tai nạn, đạo đức lái xe và 2 câu điểm liệt (Câu 181–200, đặc biệt Câu 197–198).",
+        "exceptions": "Khi giúp nạn nhân bỏng (Câu 205), ngâm/làm mát bằng nước sạch mát vừa phải — không dùng nước hoặc khăn quá lạnh gây sốc nhiệt và tổn thương thêm mô.",
+        "exampleIds": [197, 198, 200, 205]
+      },
+      {
+        "id": "c2-fire-fuel",
+        "title": "Chữa cháy xe: Tắt khóa điện ngay · Phân biệt xăng chưa tràn và đã tràn",
+        "summary": "Cắt nguồn điện trước; xăng dầu đã bùng chảy dữ dội tuyệt đối không tạt nước làm cháy lan.",
+        "rule": "Bước đầu tiên khi phát hiện khói/lửa trên xe đang chạy: bình tĩnh đưa xe vào sát lề, xa người và vật dễ cháy, tắt khóa điện ngay (Câu 204). Nếu nhiên liệu đã trào ra ngoài cháy lớn, dùng bình chữa cháy, cát, chăn chiên/vải thấm nước trùm dập (Câu 203).",
+        "scope": "Nhóm câu kỹ năng phòng cháy chữa cháy và cứu nạn cuối chương (Câu 201–205).",
+        "exceptions": "Câu 204 chỉ chọn phương án bước đầu tiên (ý 1), KHÔNG chọn 'Cả ba ý trên' dù ý 2 và 3 đều nghe hợp lý ở các bước sau.",
+        "exampleIds": [202, 203, 204]
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "chapterTitle": "Kỹ thuật lái xe",
+    "rangeLabel": "Câu 206 – 263 (gồm 11 câu điểm liệt)",
+    "coreIdea": "Tận dụng phanh động cơ bằng số thấp (không âm côn/về N khi đổ đèo), giữ tay lái ổn định và quan sát trước khi mở cửa.",
+    "antiTrapNote": "Không chọn thao tác 'đạp hết côn' hoặc 'về số N' khi xuống dốc hay vào đường trơn — mất lực hãm động cơ là nguyên nhân gây mất kiểm soát phanh.",
+    "tips": [
+      {
+        "id": "c3-engine-brake",
+        "title": "Lên số nào, xuống số đó — Tuyệt đối không về N hay tắt máy khi xuống dốc",
+        "summary": "Áp dụng cho cả xe số sàn, xe số tự động và xe tay ga.",
+        "rule": "Với ô tô xuống dốc dài: nhả ga, về số thấp và phối hợp phanh chân theo câu hỏi. Riêng Câu 206 về xe tay ga, đáp án của bộ 600 câu là giữ tay ga ở mức phù hợp và dùng cả phanh trước + sau; không chọn tắt động cơ. Đây là mẹo nhớ đáp án của tình huống thi, không có nghĩa tăng ga sẽ làm xe giảm tốc.",
+        "scope": "Nhóm câu lên/xuống dốc, qua đường ngập, đường trơn và đường sắt (Câu 206, 212–214, 223–226, 237, 252, 262).",
+        "exceptions": "Câu 206 chỉ nói về đáp án của tình huống xe tay ga trong ngân hàng 2025; không suy rộng thành cách xử lý mọi xe hoặc mọi độ dốc. Câu 214 (muốn DỪNG xe khi đang xuống dốc): về số 1 và đạp 1/2 côn tiến tới điểm dừng rồi mới về N và kéo phanh đỗ — khác với lúc đang chạy xuống dốc không được cắt côn trôi dài.",
+        "exampleIds": [206, 213, 214, 223, 252, 262]
+      },
+      {
+        "id": "c3-auto-safety",
+        "title": "Xe số tự động: Chân phải độc quyền ga–phanh · Đạp hết phanh trước khi vào số",
+        "summary": "Tách bạch hoàn toàn hai bàn đạp trên xe AT để tránh đạp nhầm ga thay phanh.",
+        "rule": "Khi khởi hành xe AT phải đạp hết phanh chân mới vào số và nhả phanh đỗ; điều chỉnh ghế khi động cơ đã nổ phải để cần số ở N, P hoặc 0; chỉ dùng chân phải điều khiển cả phanh và ga.",
+        "scope": "Áp dụng cho nhóm câu hộp số tự động và thao tác cơ bản (Câu 207, 209, 211, 238, 239).",
+        "exceptions": "Câu 209 hỏi xe số sàn (cơ khí): phải đạp hết côn → vào số 1 → nhả phanh tay → nhả 1/2 côn giữ ~3 giây rồi mới tăng ga nhả hết côn.",
+        "exampleIds": [207, 209, 238, 239]
+      },
+      {
+        "id": "c3-visibility-door",
+        "title": "Đi đêm, mưa sương mù & mở cửa kiểu 'hà lan' (hé cửa, nhìn sau)",
+        "summary": "Giảm tốc, bật đèn cốt + đèn vàng, nhìn chếch lề phải khi bị pha chói và kiểm tra phía sau trước khi mở cửa.",
+        "rule": "Gặp đèn pha ngược chiều: chuyển sang đèn cốt và nhìn chếch về lề bên phải (không nhìn thẳng đèn đối diện). Trời mưa/đường trơn: không phanh gấp, không đánh lái ngoặt. Mở cửa xe: quan sát trước–sau–bên mở, chỉ mở hé kiểm tra an toàn rồi mới mở vừa đủ.",
+        "scope": "Áp dụng cho nhóm điểm liệt về lái xe an toàn, mưa bão, rẽ/quay đầu và mở cửa (Câu 215, 225, 234, 240–246, 254–256, 260).",
+        "exceptions": "Câu 260 (tay ga mô tô): 'Tăng ga từ từ, giảm ga thật nhanh' — ngược hẳn vế trước/vế sau; đừng đọc lướt thành giống nhau.",
+        "exampleIds": [225, 234, 245, 255, 260]
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "chapterTitle": "Cấu tạo & sửa chữa",
+    "rangeLabel": "Câu 264 – 300 (không có câu điểm liệt)",
+    "coreIdea": "Phân biệt chuẩn công dụng 4 hệ thống (động cơ – truyền lực/hộp số – lái – phanh), 2 mốc niên hạn (25 tải / 20 khách) và nhận diện đúng ký hiệu táp-lô.",
+    "antiTrapNote": "Động cơ diesel tự nén cháy KHÔNG có bugi/tia lửa điện — loại ngay phương án chứa cụm 'không có tia lửa điện' ở Câu 272.",
+    "tips": [
+      {
+        "id": "c4-drivetrain",
+        "title": "Khẩu quyết công dụng 4 cụm: Động (nhiệt→cơ) · Côn (ngắt) · Số (đổi mô-men & lùi) · Lái (hướng) · Phanh (dừng)",
+        "summary": "Gọi đúng tên chức năng để không nhầm giữa ly hợp, hộp số, hệ thống truyền lực và hệ thống lái.",
+        "rule": "Động cơ biến nhiệt năng thành cơ năng; hệ thống truyền lực truyền mô-men tới bánh chủ động; ly hợp (côn) đóng/ngắt truyền động từ động cơ sang hộp số; hộp số thay đổi mô-men và có số lùi; hệ thống lái đổi/giữ hướng chuyển động; hệ thống phanh giảm tốc và giữ xe đứng yên trên dốc.",
+        "scope": "Áp dụng cho cụm câu hỏi nguyên lý cấu tạo ô tô (Câu 275–284, 291–294).",
+        "exceptions": "Câu 293 vs 294: Dây đai an toàn giữ chặt người trên ghế (không bung nổ); túi khí KHÔNG giữ chặt mà giảm va đập và hấp thụ xung lực (ý 2 và 3).",
+        "exampleIds": [272, 279, 281, 282, 294]
+      },
+      {
+        "id": "c4-lifespan-specs",
+        "title": "Niên hạn & kiểm tra kỹ thuật: Tải 25 năm · Khách >8 chỗ 20 năm · Que thăm dầu giữa Min–Max",
+        "summary": "Tránh chọn 'mức tối đa' trên que thăm dầu hoặc hướng ống xả sang phải.",
+        "rule": "Niên hạn từ năm sản xuất: ô tô tải <= 25 năm; ô tô chở người trên 8 chỗ <= 20 năm. Kiểm tra dầu động cơ: rút que lau sạch, cắm lại rồi rút xem vệt dầu phải nằm giữa vạch tối thiểu và tối đa. Ống xả không được hướng về phía trước hoặc bên phải xe.",
+        "scope": "Áp dụng cho nhóm tiêu chuẩn an toàn kỹ thuật và niên hạn (Câu 264–278).",
+        "exceptions": "Câu 267 hỏi đèn bắt buộc trên ô tô có phương án nhiễu 'Dàn đèn pha trên nóc xe' — đèn lắp thêm trên nóc không nằm trong quy định bắt buộc, nên chọn 'Ý 1 và ý 2'.",
+        "exampleIds": [264, 267, 273, 277, 278]
+      },
+      {
+        "id": "c4-dashboard-icons",
+        "title": "Đọc nhanh bảng đồng hồ: Hình nào việc nấy (Nhiệt kế · Bình dầu · Cá vàng · Lốp · ABS · Vô lăng)",
+        "summary": "Nhận diện mặt chữ và biểu tượng thay vì đoán theo màu sắc.",
+        "rule": "Vòng tròn chấm than (!): phanh đỗ / lỗi phanh; bình dầu nhỏ giọt: áp suất dầu thấp; nhiệt kế trên sóng nước: quá nhiệt nước làm mát; hình khối động cơ màu vàng: lỗi cần kiểm tra động cơ; mặt cắt lốp có dấu (!): áp suất lốp thấp; chữ ABS trong ngoặc: lỗi chống bó cứng phanh; vô lăng + (!): lỗi trợ lực lái.",
+        "scope": "Nhóm 11 câu hình ảnh cấu tạo, táp-lô và dụng cụ thoát hiểm/PCCC (Câu 227–231 ở Ch3 và 286–290, 295–300 ở Ch4).",
+        "exceptions": "Câu 290 (nút Start/Stop + Smartkey): xe số tự động vẫn BẮT BUỘC đạp hết phanh chân khi bấm khởi động.",
+        "exampleIds": [286, 287, 288, 289, 290, 295, 300]
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "chapterTitle": "Báo hiệu đường bộ",
+    "rangeLabel": "Câu 301 – 485 (185 câu có hình)",
+    "coreIdea": "Phân nhóm theo hình dáng–màu sắc (QCVN 41:2024), nắm chuỗi cấm nối tiếp (Con → Tải → Kéo rơ-moóc) và màu vạch kẻ đường (Vàng = chia 2 chiều, Trắng = chia làn cùng chiều).",
+    "antiTrapNote": "Cấm quay đầu KHÔNG cấm rẽ trái, còn biển cấm rẽ trái mới đồng thời cấm quay đầu (quy tắc cũ trước 2016 đã bỏ từ lâu, nhưng nhiều câu trong bộ 2025 kiểm tra rất kỹ phân biệt hai biển này).",
+    "tips": [
+      {
+        "id": "c5-shapes-colors",
+        "title": "Nhận diện nhanh 5 nhóm biển báo theo Hình dáng & Màu nền",
+        "summary": "Chỉ cần liếc hình khung biển đã phân biệt được tính chất bắt buộc hay cảnh báo.",
+        "rule": "Tròn viền đỏ nền trắng = Biển báo cấm (đỏ gạch chéo hoặc viền xanh gạch đỏ = cấm dừng/đỗ). Tam giác đều viền đỏ nền vàng = Nguy hiểm/Cảnh báo. Tròn nền xanh hình trắng = Hiệu lệnh (bắt buộc thi hành). Vuông/Chữ nhật nền xanh hoặc nâu = Chỉ dẫn. Chữ nhật nền trắng chữ đen = Biển phụ.",
+        "scope": "Xuyên suốt toàn bộ nhóm biển báo cơ bản (Câu 301–466).",
+        "exceptions": "Biển khu vực đông dân cư / hết khu vực đông dân cư (nền trắng hoặc nền xanh tùy mẫu chỉ dẫn đô thị) và biển báo đường ưu tiên (hình thoi vàng viền trắng) mang hình dạng đặc thù.",
+        "exampleIds": [301, 359, 362, 389, 430]
+      },
+      {
+        "id": "c5-prohibition-chain",
+        "title": "Chuỗi cấm xe cơ giới: Cấm nhỏ → Cấm lớn, KHÔNG cấm ngược lại",
+        "summary": "Nắm thứ bậc: Ô tô con < Xe tải < Máy kéo < Xe kéo rơ-moóc.",
+        "rule": "Biển cấm ô tô con mặc nhiên cấm luôn xe tải, máy kéo và xe kéo rơ-moóc. Biển cấm xe tải cấm luôn máy kéo và xe kéo rơ-moóc, NHƯNG không cấm ô tô con/xe khách. Biển cấm rẽ trái đồng thời cấm quay đầu xe; ngược lại biển cấm quay đầu KHÔNG cấm rẽ trái.",
+        "scope": "Nhóm câu biển cấm giao thông từ đầu chương (Câu 301–342).",
+        "exceptions": "Nếu có biển phụ hình xe cụ thể gắn dưới biển cấm, hiệu lực chỉ áp dụng đúng loại xe vẽ trên biển phụ; và máy kéo kéo rơ-moóc bị chi phối bởi cả nhóm máy kéo lẫn kéo moóc tùy câu.",
+        "exampleIds": [301, 304, 307, 315, 317]
+      },
+      {
+        "id": "c5-speed-signs",
+        "title": "Phân biệt biển Tốc độ tối đa (viền đỏ) và Tốc độ tối thiểu (nền xanh)",
+        "summary": "Cùng là con số nhưng khác màu khung là đảo ngược hoàn toàn ý nghĩa.",
+        "rule": "Biển tròn viền đỏ nền trắng ghi số (vd 50): tốc độ tối đa cho phép (không được chạy vượt quá). Biển tròn nền xanh chữ trắng (vd 60): tốc độ tối thiểu bắt buộc (không được chạy chậm hơn, trừ khi điều kiện không an toàn). Biển nền xanh gạch chéo đỏ = hết tốc độ tối thiểu.",
+        "scope": "Áp dụng cho nhóm biển tốc độ và hết hạn chế (Câu 360–367).",
+        "exceptions": "Biển vuông/chữ nhật nền trắng viền đỏ có dòng 'ĐÊM 70' và khung giờ '22:00 – 5:00' (Câu 360) chỉ giới hạn tốc độ tối đa trong khung giờ ban đêm.",
+        "exampleIds": [360, 361, 362, 363]
+      },
+      {
+        "id": "c5-lane-markings",
+        "title": "Vạch kẻ đường QCVN 41:2024: Vàng chia ngược chiều · Trắng chia cùng chiều · Đứt được đè · Liền cấm đè",
+        "summary": "Hai cặp đối xứng giải quyết gọn toàn bộ nhóm câu vạch kẻ đường cuối chương 5.",
+        "rule": "Màu vàng = phân chia hai chiều xe chạy ngược chiều nhau (vạch tim đường). Màu trắng = phân chia các làn xe chạy cùng chiều. Nét đứt = được phép cắt qua/đè vạch; nét liền = cấm lấn làn, cấm đè vạch; vạch kép 1 liền 1 đứt = bên nào nét đứt thì bên đó được cắt sang.",
+        "scope": "Áp dụng cho cụm câu vạch kẻ đường (Câu 476–485).",
+        "exceptions": "Vạch chữ M/zíc-zắc màu vàng sát lề (Câu 485) đánh dấu vị trí dừng xe của các phương tiện vận tải hành khách công cộng (xe buýt). Vạch hình thoi màu trắng trên mặt đường (Câu 484) báo hiệu sắp đến chỗ có bố trí vạch đi bộ qua đường.",
+        "exampleIds": [477, 478, 480, 481, 484, 485]
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "chapterTitle": "Sa hình & xử lý tình huống",
+    "rangeLabel": "Câu 486 – 600 (115 câu có hình)",
+    "coreIdea": "Giải đúng thứ tự 5 tầng 'Nhất lộ – Nhì ưu – Tam đường – Tứ hướng – Ngũ nhường' và soi kỹ mũi tên làn, đèn xanh/đỏ, biển phụ trước khi xét xe.",
+    "antiTrapNote": "Không đếm số xe hay chọn vội theo cảm giác. Nhiều câu sa hình đặt xe đi sai hướng mũi tên trên đèn hoặc lấn sang làn cấm (Câu 486, 495...) khiến thứ tự ưu tiên thay đổi hoàn toàn.",
+    "tips": [
+      {
+        "id": "c6-5-steps",
+        "title": "Quy tắc 5 tầng giải mọi ngã tư sa hình",
+        "summary": "Xét từ trên xuống dưới, dừng ngay ở tầng phân định được xe đi trước.",
+        "rule": "1) Nhất lộ: xe đã vào trong giao lộ đi trước. 2) Nhì ưu: xét nhóm xe ưu tiên đang làm nhiệm vụ theo thứ tự luật định: xe chữa cháy; nhóm xe quân sự/công an/kiểm sát và đoàn có CSGT dẫn đường; xe cứu thương; nhóm hộ đê/cứu nạn/khẩn cấp; đoàn xe tang. Các xe trong cùng một bậc không tự xếp hạng theo lực lượng. 3) Tam đường: đường ưu tiên đi trước đường không ưu tiên. 4) Tứ hướng: khi các hướng ngang cấp, xét xe bên phải và quy tắc nhường tại vòng xuyến theo báo hiệu. 5) Ngũ nhường: khi các xe đối diện đã ngang quyền ưu tiên, xe rẽ trái nhường xe đi thẳng hoặc rẽ phải.",
+        "scope": "Áp dụng cho các bài toán thứ tự đi trước/sau tại ngã ba, ngã tư, vòng xuyến (Câu 487–535).",
+        "exceptions": "Khi có đèn tín hiệu đang hoạt động bình thường (xanh/đỏ), đèn quyết định quyền đi trước biển báo ưu tiên — chỉ khi đèn tắt hoặc vàng nhấp nháy mới xét biển đường ưu tiên và bên phải trống.",
+        "exampleIds": [487, 488, 489, 490, 505, 520]
+      },
+      {
+        "id": "c6-violation-check",
+        "title": "Soi mũi tên hướng đi từng làn & biển cấm gắn dưới đèn",
+        "summary": "Với câu hỏi 'Xe nào vi phạm / chấp hành đúng', kiểm tra từng xe theo làn + đèn + biển thay vì nhìn tổng thể.",
+        "rule": "Đối chiếu 3 lớp cho mỗi xe: (a) Đèn tại làn xe đó xanh hay đỏ? (b) Mũi tên kẻ trên mặt đường hoặc biển hiệu lệnh có khớp hướng mũi tên đỏ xe định đi? (c) Có biển cấm loại xe đó hay cấm rẽ/quay đầu ở hướng vẽ mũi tên không?",
+        "scope": "Nhóm câu tìm xe vi phạm quy tắc hoặc hướng đi được phép (Câu 486, 492–504, 536–570).",
+        "exceptions": "Lưu ý xe con/xe tải có kéo rơ-moóc hay không, và xe đi theo mũi tên rẽ phải nhưng nằm ở làn đi thẳng đều tính là vi phạm.",
+        "exampleIds": [486, 495, 500, 540, 560]
+      },
+      {
+        "id": "c6-real-situations",
+        "title": "Nhóm câu tình huống thực tế cuối chương: Container mở cua, đường sắt, vượt xe đôi & cao tốc",
+        "summary": "Quan sát điểm mù xe đầu kéo, vạch liền cấm vượt, barie đang dịch chuyển và làn tăng tốc.",
+        "rule": "Khi xe container đang rẽ phải, phần đuôi và thân tạo vùng kẹp rất lớn bên phải — phải giảm tốc chờ xe container rẽ xong, tuyệt đối không luồn vào bên phải hay vượt ẩu (Câu 600). Gặp rào chắn đường sắt đang dịch chuyển phải dừng trước rào chắn (Câu 596). Không vượt khi xe phía trước đang vượt xe khác trên đường 2 chiều/vạch liền (Câu 598).",
+        "scope": "Cụm câu tình huống xử lý an toàn phần cuối (Câu 580–600).",
+        "exceptions": "Câu 597: xe con đỏ lao thẳng từ nhánh nhập cắt ngang vào làn chính trước mũi xe đi thẳng thay vì chạy trên làn tăng tốc và nhường đường là SAI; Câu 599: xe vàng vượt khi vạch kép phía bên xe vàng là nét đứt và phía trước thoáng là ĐÚNG.",
+        "exampleIds": [595, 596, 597, 598, 599, 600]
+      }
+    ]
+  }
+]

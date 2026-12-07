@@ -1,0 +1,15 @@
+{
+  "source": "Bộ Công an - Cục Cảnh sát giao thông, Bộ 600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ (2025)",
+  "pages": 186,
+  "questions": 600,
+  "criticalQuestions": 60,
+  "questionsWithFigures": 318,
+  "answersByOption": {
+    "1": 200,
+    "2": 187,
+    "3": 152,
+    "4": 61
+  },
+  "issueCount": 0,
+  "issues": []
+}
