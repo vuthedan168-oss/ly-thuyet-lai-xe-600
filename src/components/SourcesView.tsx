@@ -141,19 +141,33 @@ export function SourcesView() {
       </section>
 
       <section className="card-surface rounded-2xl border border-slate-200 p-5 dark:border-slate-700">
-        <h2 className="text-base font-bold">Cuốn sách bạn gửi</h2>
+        <h2 className="text-base font-bold">Sách mẹo của Đỗ Thanh Tuấn & đối chiếu thư mục EMIC</h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-          Ảnh bìa bạn cung cấp ghi “Sách mẹo giải 600 câu luật”, Đỗ Thanh Tuấn, bản 2025. Mục lục thư viện công khai hiện xác nhận một ấn bản 2024 cùng tác giả, NXB Đồng Nai, ISBN 978-604-42-0794-0, dài 16 trang; liên kết Shopee bạn gửi dừng ở trang xác minh nên chưa đối chiếu được ISBN hoặc nội dung của bản 2025. Ứng dụng chỉ tóm lược mẹo bằng lời riêng và kiểm tra lại phạm vi trên bộ câu hỏi, không lưu bản quét hay chép nguyên văn trang sách.
+          Ảnh bìa do người dùng cung cấp ghi <em>“Sách mẹo giải 600 câu luật”</em>, tác giả <strong>Đỗ Thanh Tuấn</strong>, năm <strong>2025</strong>. Hồ sơ thư mục công khai tại thư viện EMIC xác nhận ấn bản <strong>2024</strong> cùng tác giả do <strong>NXB Đồng Nai</strong> xuất bản, <strong>ISBN 978-604-42-0794-0</strong>, độ dài <strong>16 trang</strong>. Hiện chưa có bản công khai của ấn bản 2025 để xác minh từng ví dụ cụ thể trong sách.
         </p>
-        <a
-          href="https://www.emiclib.com/Item/ItemDetail/1825021"
-          target="_blank"
-          rel="noreferrer"
-          className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
-        >
-          Mở hồ sơ thư mục công khai của ấn bản 2024
-          <ArrowUpRight className="h-3.5 w-3.5" />
-        </a>
+        <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+          Ứng dụng tự diễn giải độc lập các quy tắc phổ biến từ sách và nguồn công khai bằng lời riêng, kiểm chứng trực tiếp tỷ lệ khớp/ngoại lệ trên bộ 600 câu hiện có trong <code className="text-xs">questions.json</code>, tuyệt đối không lưu bản quét (scan) hay sao chép nguyên văn trang sách.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-3">
+          <a
+            href="https://www.emiclib.com/Item/ItemDetail/1825021"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
+          >
+            Hồ sơ EMIC ấn bản 2024
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
+          <a
+            href="https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/29/470578-1790671323_v1_1790672463_signed.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
+          >
+            Công báo · bản hợp nhất 74/2026
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
+        </div>
       </section>
     </div>
   );

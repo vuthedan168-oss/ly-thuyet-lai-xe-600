@@ -28,6 +28,7 @@ interface QuestionCardProps {
   mode: 'study' | 'exam-active' | 'exam-review';
   selectedOption: number | null;
   revealAnswer: boolean;
+  forceShowFeedback?: boolean;
   showExplanationDefault?: boolean;
   isFlagged?: boolean;
   onSelectOption: (optionId: number) => void;
@@ -45,6 +46,7 @@ export function QuestionCard({
   mode,
   selectedOption,
   revealAnswer,
+  forceShowFeedback = false,
   showExplanationDefault = true,
   isFlagged = false,
   onSelectOption,
@@ -59,8 +61,10 @@ export function QuestionCard({
 
   const hasAnswered = selectedOption !== null;
   const isCorrect = hasAnswered && selectedOption === question.correctOption;
-  const showFeedback = revealAnswer && (mode === 'exam-review' || hasAnswered);
-  const effectiveExpOpen = showFeedback && (expOpen || mode === 'exam-review');
+  const showFeedback =
+    mode !== 'exam-active' &&
+    (forceShowFeedback || (revealAnswer && (mode === 'exam-review' || hasAnswered)));
+  const effectiveExpOpen = showFeedback && (expOpen || mode === 'exam-review' || forceShowFeedback);
 
   const memoryStatus = progress?.memoryStatus ?? 'unseen';
   const bookmarked = progress?.bookmarked ?? false;

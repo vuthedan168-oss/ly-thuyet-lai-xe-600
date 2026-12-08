@@ -31,6 +31,16 @@ export const OFFICIAL_SOURCES: OfficialSourceItem[] = [
     url: 'https://xaydungchinhsach.chinhphu.vn/huong-dan-su-dung-bo-600-cau-hoi-dung-de-sat-hach-lai-xe-co-gioi-duong-bo-119250513110514585.htm',
   },
   {
+    id: 'tt-38-2024-bgtvt',
+    title: 'Văn bản hợp nhất 74/2026/VBHN-TT-BXD — quy định tốc độ và khoảng cách an toàn (hợp nhất TT38/2024)',
+    issuer: 'Bộ Xây dựng (Công báo Chính phủ)',
+    effectivePeriod: 'Bản hợp nhất ngày 15/09/2026; TT38 có hiệu lực từ 01/01/2025, được sửa đổi bởi TT09/2025 từ 01/07/2025',
+    status: 'hiện hành',
+    summary:
+      'Bản hợp nhất ghi tại Điều 11 các cự ly tối thiểu trong điều kiện đường khô ráo, không sương mù, không trơn trượt, bằng phẳng, đường thẳng, tầm nhìn bảo đảm: 60 km/h (35 m), >60–80 (55 m), >80–100 (70 m), >100–120 (100 m).',
+    url: 'https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/29/470578-1790671323_v1_1790672463_signed.pdf',
+  },
+  {
     id: 'tt-12-2025-bca',
     title: 'Thông tư 12/2025/TT-BCA quy định về sát hạch, cấp giấy phép lái xe',
     issuer: 'Bộ Công an',
@@ -85,8 +95,24 @@ export const OFFICIAL_SOURCES: OfficialSourceItem[] = [
 
 export const MNEMONIC_REFERENCES = [
   {
-    label: 'Thư viện EMIC — hồ sơ thư mục sách mẹo của Đỗ Thanh Tuấn (ấn bản 2024)',
+    label: 'Thư viện EMIC — Sách mẹo của Đỗ Thanh Tuấn (NXB Đồng Nai, ấn bản 2024, ISBN 978-604-42-0794-0, 16 trang)',
     url: 'https://www.emiclib.com/Item/ItemDetail/1825021',
+  },
+  {
+    label: 'Tập Lái Xe — Mẹo có phạm vi áp dụng và câu ngoại lệ (tham khảo)',
+    url: 'https://taplaixe.vn/meo-thi-ly-thuyet-lai-xe',
+  },
+  {
+    label: 'Chợ Giá — Tổng hợp mẹo thi lý thuyết bằng lái xe (tham khảo đối chiếu)',
+    url: 'https://chogia.vn/thi-thu-bang-lai-xe/meo-thi-bang-lai/',
+  },
+  {
+    label: 'Kiến Thức Cần Nhớ — Bài mẹo cũ "trừ 30" (để đối chiếu sai lệch với bộ 2025 & TT38/2024)',
+    url: 'https://kienthuccannho.wordpress.com/2025/03/10/meo-phan-ly-thuyet-chu-600-cau/',
+  },
+  {
+    label: 'Công báo Chính phủ — Văn bản hợp nhất 74/2026/VBHN-TT-BXD (TT38/2024, bản cập nhật hợp nhất)',
+    url: 'https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/29/470578-1790671323_v1_1790672463_signed.pdf',
   },
   {
     label: 'Ôn Thi GPLX — mẹo theo mẫu câu, có câu ví dụ và ngoại lệ (rà soát 26/11/2026)',
@@ -103,10 +129,6 @@ export const MNEMONIC_REFERENCES = [
   {
     label: 'Car Things — Ôn 600 câu theo 6 chương, phân tích mẹo sai (10/2026)',
     url: 'https://carthings.vn/bai-viet/cach-hoc-ly-thuyet-lai-xe-o-to-de-nho-on-600-cau-theo-6-chuong-2',
-  },
-  {
-    label: 'Tập Lái Xe — Mẹo có phạm vi áp dụng và câu ngoại lệ (tham khảo)',
-    url: 'https://taplaixe.vn/meo-thi-ly-thuyet-lai-xe',
   },
   {
     label: 'Báo Tuổi Trẻ — Cảnh báo rủi ro lạm dụng mẹo đoán chữ ở bộ 600 câu 2025',
