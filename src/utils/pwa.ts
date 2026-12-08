@@ -1,11 +1,18 @@
 import type { Question } from '../types';
 
+export function withBase(path: string): string {
+  const clean = path.replace(/^\/+/, '');
+  return `${import.meta.env.BASE_URL}${clean}`;
+}
+
 export function registerServiceWorker(): void {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {
-      // ignore registration error in unsupported embedded contexts
-    });
+    navigator.serviceWorker
+      .register(withBase('sw.js'), { scope: import.meta.env.BASE_URL })
+      .catch(() => {
+        // ignore registration error in unsupported embedded contexts
+      });
   });
 }
 
@@ -14,7 +21,11 @@ export async function precacheAllFigures(
   onProgress: (done: number, total: number) => void
 ): Promise<{ cached: number; total: number }> {
   const urls = Array.from(
-    new Set(questions.map((q) => q.figure).filter((u): u is string => Boolean(u)))
+    new Set(
+      questions
+        .map((q) => (q.figure ? withBase(q.figure) : null))
+        .filter((u): u is string => Boolean(u))
+    )
   );
   const total = urls.length;
   if (!('caches' in window)) {

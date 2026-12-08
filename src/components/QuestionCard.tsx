@@ -17,6 +17,7 @@ import {
   ZoomIn,
 } from 'lucide-react';
 import type { Question, QuestionExplanation, QuestionProgress } from '../types';
+import { withBase } from '../utils/pwa';
 import { formatDueLabel, type SRSRating } from '../utils/srs';
 import { FigureLightbox } from './FigureLightbox';
 
@@ -147,7 +148,7 @@ export function QuestionCard({
             aria-label={`Xem phóng to hình minh họa câu ${question.id}`}
           >
             <img
-              src={question.figure}
+              src={withBase(question.figure)}
               alt={`Hình minh họa câu ${question.id}`}
               loading="lazy"
               className="mx-auto max-h-72 w-auto object-contain"
@@ -158,7 +159,7 @@ export function QuestionCard({
             </span>
           </button>
           <FigureLightbox
-            src={zoomed ? question.figure : null}
+            src={zoomed ? withBase(question.figure) : null}
             alt={`Câu ${question.id} — Chương ${question.chapter}`}
             onClose={() => setZoomed(false)}
           />

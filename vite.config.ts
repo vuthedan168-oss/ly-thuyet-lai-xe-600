@@ -1,26 +1,36 @@
-import { defineConfig, type Plugin } from 'vite';
+import { defineConfig, loadEnv, type Plugin, type ResolvedConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 /**
  * Generates a versioned service worker (sw.js) in the build output containing
- * exact hashed bundle URLs so the app works reliably offline without third-party
- * PWA plugin version conflicts.
+ * exact base-prefixed bundle URLs so the app works reliably offline both at
+ * root (`/`) and under a GitHub Pages repository subpath (`/repo-name/`).
  */
 function offlinePwaPlugin(): Plugin {
   const buildId = `lx600-${Date.now().toString(36)}`;
+  let base = '/';
   return {
     name: 'offline-pwa-sw',
     apply: 'build',
+    configResolved(config: ResolvedConfig) {
+      base = config.base.endsWith('/') ? config.base : `${config.base}/`;
+    },
     generateBundle(_options, bundle) {
-      const precacheUrls = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg'];
+      const precacheUrls = [
+        base,
+        `${base}index.html`,
+        `${base}manifest.webmanifest`,
+        `${base}icon.svg`,
+      ];
       for (const fileName of Object.keys(bundle)) {
         if (!fileName.endsWith('.map')) {
-          precacheUrls.push(`/${fileName}`);
+          precacheUrls.push(`${base}${fileName}`);
         }
       }
 
       const swSource = `
+const BASE = ${JSON.stringify(base)};
 const CACHE_NAME = '${buildId}';
 const FIGURES_CACHE = 'lx600-figures-v1';
 const PRECACHE_URLS = ${JSON.stringify(precacheUrls)};
@@ -49,7 +59,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.startsWith('/figures/')) {
+  if (url.pathname.startsWith(BASE + 'figures/')) {
     event.respondWith(
       caches.open(FIGURES_CACHE).then(async (cache) => {
         const hit = await cache.match(request);
@@ -67,10 +77,10 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          caches.open(CACHE_NAME).then((cache) => cache.put(BASE + 'index.html', copy));
           return response;
         })
-        .catch(() => caches.match('/index.html'))
+        .catch(() => caches.match(BASE + 'index.html'))
     );
     return;
   }
@@ -79,7 +89,7 @@ self.addEventListener('fetch', (event) => {
     caches.match(request).then((cached) => {
       if (cached) return cached;
       return fetch(request).then((response) => {
-        if (response.ok && url.pathname.startsWith('/assets/')) {
+        if (response.ok && url.pathname.startsWith(BASE + 'assets/')) {
           const copy = response.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
         }
@@ -99,19 +109,23 @@ self.addEventListener('fetch', (event) => {
   };
 }
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), offlinePwaPlugin()],
-  build: {
-    target: 'es2022',
-    sourcemap: false,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom', 'lucide-react'],
-          questions: ['./src/data/questions.json'],
-          explanations: ['./src/data/explanations.json'],
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, '.', 'VITE_');
+  return {
+    base: env.VITE_BASE_PATH || '/',
+    plugins: [react(), tailwindcss(), offlinePwaPlugin()],
+    build: {
+      target: 'es2022',
+      sourcemap: false,
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            vendor: ['react', 'react-dom', 'lucide-react'],
+            questions: ['./src/data/questions.json'],
+            explanations: ['./src/data/explanations.json'],
+          },
         },
       },
     },
-  },
+  };
 });

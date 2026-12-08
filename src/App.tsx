@@ -27,6 +27,7 @@ import type {
   UserStore,
 } from './types';
 import { computeNextSRS, createEmptyProgress, type SRSRating } from './utils/srs';
+import { withBase } from './utils/pwa';
 import {
   applyTheme,
   createDefaultStore,
@@ -370,7 +371,7 @@ export function App() {
             onClick={() => navigateTo('dashboard')}
             className="flex items-center gap-2.5 text-left"
           >
-            <img src="/icon.svg" alt="" className="h-9 w-9 rounded-xl shadow-xs" />
+            <img src={withBase('icon.svg')} alt="" className="h-9 w-9 rounded-xl shadow-xs" />
             <div>
               <div className="text-sm font-extrabold tracking-tight text-[#0F1F38] dark:text-white">
                 Lái Xe 600

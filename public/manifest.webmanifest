@@ -2,14 +2,15 @@
   "name": "Lái Xe 600 — Ôn Lý Thuyết Ô Tô",
   "short_name": "Lái Xe 600",
   "description": "Ôn tập 600 câu lý thuyết lái xe ô tô CSGT 2025, giải thích từng câu, mẹo 6 chương và thi thử hạng B.",
-  "start_url": "/",
+  "start_url": ".",
+  "scope": ".",
   "display": "standalone",
   "background_color": "#08101D",
   "theme_color": "#0F1F38",
   "lang": "vi",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
